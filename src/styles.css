@@ -59,6 +59,14 @@ button.book {
     color: white
 }
 
+#home,
+#about,
+#events {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
 img {
     width: 100%;
 }
@@ -125,4 +133,8 @@ div.current-menu {
     font-style: italic;
     text-transform: lowercase;
     margin-top: 3px;
+}
+
+.disabled {
+    display: none;
 }
