@@ -12,7 +12,7 @@ export default {
   plugins: [
     new HtmlWebpackPlugin({
       template: "./src/index.html",
-      inject: 'head',
+      inject: 'body',
     }),
   ],
   module: {
@@ -34,6 +34,10 @@ export default {
                     }
                 }
             }],
+      },
+      {
+      test: /\.(png|svg|jpg|jpeg|gif)$/i,
+      type: 'asset/resource',
       },
     ],
   },

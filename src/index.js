@@ -1,3 +1,4 @@
 import "./styles.css";
+import { loadContent } from "./load.js";
 
-console.log("test");
+loadContent();
