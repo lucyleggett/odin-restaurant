@@ -15,6 +15,8 @@ body {
     font-size: 18px;
     color: rgb(58, 39, 32);
     background-color: papayawhip;
+    line-height: 1.6;
+    box-sizing: content-box;
 }
 
 header {
@@ -135,4 +137,48 @@ div.current-menu {
 
 .disabled {
     display: none;
+}
+
+#about:not(.disabled) {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#about:not(.disabled) > div.img-intro {
+    display: flex;
+    flex: initial;
+    justify-content: space-around;
+    padding-left: 80px;
+}
+
+p.olu-name,
+p.aisling-name {
+    font-family: "Rammetto One", sans-serif;
+    font-size: clamp(30px, 4vw, 50px);
+    text-transform: uppercase;
+    align-self: center;
+    color: goldenrod;
+}
+
+div.img-wrapper > img {
+    display: flex;
+    height: clamp(300px, 50vw, 500px);
+    width: auto;
+    z-index: 1;
+    border: 1px solid transparent;
+    border-radius: 20px;
+    margin: 0 40px 0 40px;
+}
+
+div.img-wrapper > p.credit {
+    position: relative;
+    top: 500px;
+    z-index: 2;
+}
+
+#about:not(.disabled) > .intro {
+    width: clamp(150px, 100%, 850px);
+    text-align: center;
 }
