@@ -1,6 +1,6 @@
 import img from "./images/madeline-liu-5mhiG8VQEqc-unsplash.jpg";
 
-export function loadContent() {
+function loadContent() {
     const homeDiv = document.querySelector("#home");
 
     const heroDiv = document.createElement("div");
@@ -40,3 +40,5 @@ export function loadContent() {
     menuDiv.appendChild(currentMenuDiv);
     homeDiv.append(heroDiv, menuDiv);
 }
+
+export { loadContent, homeDiv, };
