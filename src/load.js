@@ -12,6 +12,7 @@ function loadContent() {
     const heroImg = document.createElement("img");
     heroImg.src = img;
     heroImg.alt = 'Fine dining dish decorated with edible flowers on a white, leaf-shaped plate';
+    heroImg.classList.add("hero");
     const heroImgCredit = document.createElement("p");
     heroImgCredit.classList.add("credit");
     heroImgCredit.innerHTML = "Photo by <a href='https://unsplash.com/@madeline_sd?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'>Madeline Liu</a> on <a href='https://unsplash.com/photos/gourmet-appetizer-on-a-leaf-shaped-plate-5mhiG8VQEqc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText'>Unsplash</a>";
