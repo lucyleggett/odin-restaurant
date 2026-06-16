@@ -41,4 +41,4 @@ function loadContent() {
     homeDiv.append(heroDiv, menuDiv);
 }
 
-export { loadContent, homeDiv, };
+export { loadContent };
