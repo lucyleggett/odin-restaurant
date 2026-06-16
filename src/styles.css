@@ -178,7 +178,7 @@ div.img-wrapper > p.credit {
     z-index: 2;
 }
 
-#about:not(.disabled) > .intro {
+#about:not(.disabled) > p.intro {
     width: clamp(150px, 100%, 850px);
     text-align: center;
 }
