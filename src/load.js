@@ -21,7 +21,7 @@ function loadContent() {
     const menuDiv = document.createElement("div");
     menuDiv.classList.add("menu");
     const menuTitle = document.createElement("h1");
-    menuTitle.textContent = "Our Menu";
+    menuTitle.textContent = "Menu";
     const menuDesc = document.createElement("p");
     menuDesc.innerHTML = "Crafted to excite, to challenge, to explore. <br>A connection between foraged ingredients, local growers and a sustainable outlook."
     const weeklyTitle = document.createElement("h2");
