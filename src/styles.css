@@ -5,6 +5,10 @@ html, body {
     margin: 0;
 }
 
+body {
+    background-color: papayawhip;
+}
+
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
     display: none;
@@ -17,7 +21,6 @@ body::-webkit-scrollbar {
     width: 100vw;
     height: 100vh;
     margin: 0;
-    background-color: papayawhip;
 }
 
 * {
@@ -38,7 +41,7 @@ header > h1 {
     font-family: "Rammetto One", sans-serif;
     font-weight: 400;
     text-transform: uppercase;
-    font-size: clamp(50px, 4em, 80px);
+    font-size: clamp(50px, 7vw, 80px);
     margin: 0;
     margin-right: 20px;
 }
@@ -49,6 +52,8 @@ nav {
     justify-content: space-between;
     align-items: center;
     width: clamp(300px, 100%, 500px);
+    height: min-content;
+    align-self: center;
 }
 
 button {
@@ -69,7 +74,7 @@ button {
 
 .tab-indicator {
   position: absolute;
-  bottom: 40px;
+  bottom: -6px;
   left: 0;
   height: 3px;
   background-color: rgb(58, 39, 32);

@@ -32,14 +32,12 @@ function initTabs() {
         updateIndicator(initialActive);
     }, 0);
 
-    tabs.forEach(tab => {
-        tab.addEventListener("click", (e) => {
-            tabs.forEach(tab => tab.classList.remove("active"));
-            tab.classList.add("active");
-
-            updateIndicator(tab);
-
-            const targetId = tab.classList[1];
+    tabs.forEach(currentTab => {
+        currentTab.addEventListener("click", (e) => {
+            tabs.forEach(t => t.classList.remove("active"));
+            currentTab.classList.add("active");
+            updateIndicator(currentTab);
+            const targetId = currentTab.classList[1];
             showOnly(targetId);
         });
     });
