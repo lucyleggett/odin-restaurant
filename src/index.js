@@ -1,5 +1,5 @@
 import "./styles.css";
-import { loadContent } from "./load.js";
+import { preloadCriticalAsset, loadContent } from "./load.js";
 
 loadContent();
 

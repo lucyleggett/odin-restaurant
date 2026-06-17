@@ -4,6 +4,16 @@ import img3 from "./images/darko-pribeg-vHHWs06SiPk-unsplash.jpg";
 import img4 from "./images/annie-spratt-htGAp5LIBhI-unsplash.jpg";
 import img5 from "./images/rc-cf-FMh5o5m5N9E-unsplash.jpg";
 
+function preloadCriticalAsset(...url) {
+  const link = document.createElement("link");
+  link.rel = "preload";
+  link.as = "image";
+  link.href = url;
+  document.head.appendChild(link);
+}
+
+preloadCriticalAsset(img, img2, img3, img4, img5);
+
 function loadContent() {
     const homeDiv = document.querySelector("#home");
 
