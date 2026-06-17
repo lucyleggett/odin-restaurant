@@ -1,20 +1,53 @@
 import "./styles.css";
-import { loadContent, } from "./load.js";
+import { loadContent } from "./load.js";
 
 loadContent();
 
-const homeBtn = document.querySelector("button.home");
-const homeDiv = document.querySelector("#home");
-const aboutDiv = document.querySelector("#about");
-const aboutBtn = document.querySelector("button.about");
-const eventsDiv = document.querySelector("#events");
-const eventsBtn = document.querySelector("button.events");
+const tabs = document.querySelectorAll('.tab-btn');
+const indicator = document.querySelector('.tab-indicator');
+const pages = document.querySelectorAll('.page');
 
-const showOnly = (activeDiv) => {
-    [homeDiv, aboutDiv, eventsDiv].forEach(div => div.classList.add("disabled"));
-    activeDiv.classList.remove("disabled");
+const showOnly = (activeId) => {
+    pages.forEach(page => {
+        if (page.id === activeId) {
+            page.classList.remove("disabled");
+            page.classList.add("active");
+        } else {
+            page.classList.remove("active");
+            page.classList.add("disabled");
+        }
+    });
 };
 
-homeBtn.addEventListener("click", () => showOnly(homeDiv));
-aboutBtn.addEventListener("click", () => showOnly(aboutDiv));
-eventsBtn.addEventListener("click", () => showOnly(eventsDiv));
+function updateIndicator(activeTab) {
+    if (!activeTab) return;
+    indicator.style.width = `${activeTab.offsetWidth}px`;
+    indicator.style.transform = `translateX(${activeTab.offsetLeft}px)`;
+}
+
+function initTabs() {
+    const initialActive = document.querySelector('.tab-btn.active');
+    
+    setTimeout(() => {
+        updateIndicator(initialActive);
+    }, 0);
+
+    tabs.forEach(tab => {
+        tab.addEventListener("click", (e) => {
+            tabs.forEach(t => t.classList.remove("active"));
+            tab.classList.add("active");
+
+            updateIndicator(tab);
+
+            const targetId = tab.classList[1];
+            showOnly(targetId);
+        });
+    });
+}
+
+initTabs();
+
+window.addEventListener('resize', () => {
+    const currentActive = document.querySelector('.tab-btn.active');
+    updateIndicator(currentActive);
+});
