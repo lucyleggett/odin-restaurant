@@ -34,7 +34,7 @@ function initTabs() {
 
     tabs.forEach(tab => {
         tab.addEventListener("click", (e) => {
-            tabs.forEach(t => t.classList.remove("active"));
+            tabs.forEach(tab => tab.classList.remove("active"));
             tab.classList.add("active");
 
             updateIndicator(tab);
