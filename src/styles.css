@@ -67,20 +67,19 @@ button.book {
     width: 100%;
 }
 
-.hero > img {
-    position: relative;
+#home > .img-wrapper > img {
     width: 100%;
 }
 
 p.credit {
     font-size: 12px;
-    padding-left: 10px;
     position: absolute;
-    bottom: 5px;
-    left: 5px;
+    bottom: 3px;
+    right: 10px;
     color: white;
     background-color: transparent;
     z-index: 2;
+    margin: 0;
 }
 
 a {
@@ -163,6 +162,7 @@ p.aisling-name {
     text-transform: uppercase;
     align-self: center;
     color: goldenrod;
+    margin: 40px;
 }
 
 div.img-intro > div.img-wrapper > img {
@@ -171,7 +171,6 @@ div.img-intro > div.img-wrapper > img {
     width: auto;
     z-index: 1;
     border: 1px solid transparent;
-    margin: 0 40px 0 40px;
 }
 
 img:not(.hero) {
@@ -217,15 +216,13 @@ img:not(.hero) {
 
 div.img-wrapper {
     position: relative;
+    display: flex;
 }
 
-div.img-wrapper .restaurant {
-    flex: 0 1 100%;
-}
-
+div.img-wrapper .restaurant,
 div.img-wrapper .forage,
-div.img-wrapper .chef {
-    flex: 0 1 50%;
+div.img-wrapper .chef  {
+    flex: 0 1 100%;
 }
 
 .flex-container > .img-wrapper > img {

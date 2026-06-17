@@ -8,7 +8,7 @@ function loadContent() {
     const homeDiv = document.querySelector("#home");
 
     const heroDiv = document.createElement("div");
-    heroDiv.classList.add("hero");
+    heroDiv.classList.add("img-wrapper");
     const heroImg = document.createElement("img");
     heroImg.src = img;
     heroImg.alt = 'Fine dining dish decorated with edible flowers on a white, leaf-shaped plate';
@@ -70,7 +70,7 @@ function loadContent() {
     
     const introText = document.createElement("p");
     introText.classList.add("intro");
-    introText.innerHTML = "Cove was born in 2018, the brain child of Olu and Aisling, who met while in the same cohort at Le Cordon Bleu.<br>Cove'\u0027's philosophy is simple: nature is not something other, something apart. Cove endeavours to break down the barrier between inside and outside, to remind you that behind every plate are myriad tales of growth, symbiosis and sacrifice.<br>At Cove more than anywhere, entering the restaurant doesn't mean leaving the natural world at the door. Expect to connect with the ecosytem using every sense.";
+    introText.innerHTML = "Cove was born in 2018, the brain child of Olu and Aisling, who met while in the same cohort at Le Cordon Bleu.<br>Cove's philosophy is simple: nature is not something other, something apart. Cove endeavours to break down the barrier between inside and outside, to remind you that behind every plate are myriad tales of growth, symbiosis and sacrifice.<br>At Cove more than anywhere, entering the restaurant doesn't mean leaving the natural world at the door. Expect to connect with the ecosytem using every sense.";
     
     aboutDiv.append(imgIntroDiv, introText);
 }
